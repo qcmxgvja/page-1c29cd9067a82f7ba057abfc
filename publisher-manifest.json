@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "fbc1a9e5c62461101d3f9055",
+  "owner": "qcmxgvja",
+  "repo": "page-1c29cd9067a82f7ba057abfc",
+  "title": "RYM",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1c29cd9067a82f7ba057abfc",
+      "a": "RYM",
+      "b": "2027官方最新地址导航",
+      "entity": "RYM",
+      "brand": "RYM",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "5f77c0e5815a1b44cf1cfbf0e0aea1a3e51b07f35ddd050fbbc2acfe3fd870d3",
+      "content": {
+        "primary_entity": "RYM",
+        "keyword1": "RYM",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，导入订阅后即可连接使用。",
+          "AI_CLIENTS_TITLE": "客户端按设备选择",
+          "AI_CLOSING_TEXT": "选定套餐后下载对应客户端，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选好设备，连接海外网络",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，月付起价 ¥15，年付最低 ¥150。旗舰版每月 300GB 流量、5 台设备同时在线，并带 IPLC 专线优化；团队版每月 1000GB、20 台设备，适合小型协作场景。按设备系统下载对应客户端，导入订阅后即可使用。",
+          "AI_FEATURES_INTRO": "从流量、设备数量和线路类型三个维度挑选合适档位。",
+          "AI_FEATURES_TITLE": "围绕用量与设备挑选",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备；团队版每月 1000GB、20 台设备。",
+          "AI_FEATURE_TEXT_2": "旗舰版提供 IPLC 专线并针对游戏延迟优化；团队版使用 VIP 专属高带宽节点与定制路由。",
+          "AI_FEATURE_TEXT_3": "三档均支持月付与年付，年付价格约为十个月费用，长期使用更划算。",
+          "AI_FEATURE_TITLE_1": "按流量与设备选档",
+          "AI_FEATURE_TITLE_2": "线路类型差异",
+          "AI_FEATURE_TITLE_3": "月付与年付周期",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅导入，三步即可开始使用。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "RYM 提供多档海外网络加速订阅，覆盖基础浏览、流媒体与游戏加速场景，按设备数量与每月流量选择档位，年付可降低月均成本。",
+          "AI_HERO_SUBTITLE": "多档订阅，按设备与流量选择",
+          "AI_HIGHLIGHT_1": "月付 ¥15 起，年付更省",
+          "AI_HIGHLIGHT_2": "旗舰版 300GB 与 5 台设备",
+          "AI_HIGHLIGHT_3": "IPLC 专线游戏加速优化",
+          "AI_PLANS_INTRO": "对比三档套餐的流量、设备数与线路差异，按实际用量选择。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据每月流量需求与同时在线设备数量，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备数量限制与线路类型，确认满足当前设备与使用场景。",
+          "AI_STEP_TEXT_3": "按设备系统下载对应客户端，参照客户端文档导入订阅配置并连接。",
+          "AI_STEP_TITLE_1": "选择套餐档位",
+          "AI_STEP_TITLE_2": "确认适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "RYM 海外加速订阅",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。可以按家中常用设备数量选择，手机、电脑和平板一般都需要同时连接。",
+          "AI_FAQ_ANSWER_2": "RYM 可在 iOS、Android、Windows 和 macOS 等系统上通过常见客户端导入订阅使用。具体支持情况和客户端下载方式请参考对应客户端的配置文档。",
+          "AI_FAQ_ANSWER_3": "各套餐都包含极速流量。基础版每月 100GB，适合轻度浏览；旗舰版每月 300GB，适合日常视频；团队版每月 1000GB，适合多设备高流量场景。",
+          "AI_FAQ_ANSWER_4": "RYM 支持月付和年付两种周期。年付方案通常更划算，例如基础版按年付仅需 ¥150/年，旗舰版按年付仅需 ¥350/年，团队版按年付仅需 ¥850/年。",
+          "AI_FAQ_ANSWER_5": "可以，同一订阅可以在多台设备上使用，但会占用对应套餐的设备在线数量。如果超出设备限制，建议升级套餐或切换设备使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "RYM 各套餐最多支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_2": "如何在不同系统上配置 RYM 订阅？",
+          "AI_FAQ_QUESTION_3": "不同套餐的流量额度有什么区别？",
+          "AI_FAQ_QUESTION_4": "RYM 支持哪些付费周期？年付是否更优惠？",
+          "AI_FAQ_QUESTION_5": "可以在多台设备上使用同一个 RYM 订阅吗？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ndbcf.cn",
+    "host": "ndbcf.cn"
+  },
+  "file_hashes": {
+    "index.html": "ff69793c4ead30ec7d5ef86fa63fc11f40981448686696d546bc2bccbd82077f",
+    "sitemap.xml": "a56237183a54482e0b4a8d98594001500125903ef2f45f3664a615b4f9e9d1a9",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "a982b2c68ba54f707759a6da269b0fc80c1145a5fc992a9df1c4dded2114b36d",
+    "robots.txt": "dde11cd55aa31ad8d016f75224f68f351b39c5cc8127247ca52248a0a527634c",
+    "1253408eb96dc3c36ac1fb1587c0bbfe.txt": "ed207d86ad63ed97fa45a9cce5caf6c8c3201ec11045f19f947ba9feae3d7113"
+  },
+  "revision": "d9ead84e07877fb86ac765be14402026296889955901093db2f94ef11320a6d7"
+}
